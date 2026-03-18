@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Research output (generated, not tracked)
+tmp/
+research-toolkit/tmp/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
